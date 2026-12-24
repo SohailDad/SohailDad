@@ -21,8 +21,8 @@
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> About Me
 
-<img align="right" alt="Coding Animation" width="320" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
-
+<!-- <img align="right" alt="Coding Animation" width="320" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" /> -->
+<img align="right" alt="Coding Animation" width="340" src="about.gif" />
 I'm a software developer focused on building full-stack applications, AI-powered solutions, and scalable backend systems.
 
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt="" /> BS in Computer Science, Abasyn University Islamabad Campus
