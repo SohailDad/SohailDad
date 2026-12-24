@@ -155,7 +155,7 @@ I'm a software developer focused on building full-stack applications, AI-powered
         <li>Answers based on business-specific information</li>
       </ul>
       <p><code>AI</code> <code>RAG</code> <code>LLMs</code> <code>Python</code> <code>API Integration</code></p>
-      <p align="center"><a href="https://github.com/SohailDad/securitychecked-chatbot"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
+      <p align="center"><a href="https://securitychecked.org/"><img src="https://img.shields.io/badge/Visit_Website-2F81F7?style=for-the-badge" alt="Visit Website" /></a></p>
     </td>
   </tr>
 </table>
@@ -165,16 +165,16 @@ I'm a software developer focused on building full-stack applications, AI-powered
 ## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SohailDad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohailDad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SohailDad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SohailDad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SohailDad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=SohailDad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SohailDad&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <img src="https://readme-activity-graph.vercel.app/graph?username=SohailDad&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </p>
 
 ---
