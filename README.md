@@ -121,45 +121,6 @@ I'm a software developer focused on building full-stack applications, AI-powered
 
 ---
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center"><img src="https://api.iconify.design/lucide/scan-face.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Identity Verification System</h3>
-      <ul>
-        <li>AI-powered identity verification backend</li>
-        <li>Face recognition and verification</li>
-        <li>REST APIs with FastAPI</li>
-        <li>Deployed on AWS EC2 with Nginx and systemd</li>
-      </ul>
-      <p><code>Next.js</code> <code>Python</code> <code>FastAPI</code> <code>DeepFace</code> <code>ArcFace</code> <code>RetinaFace</code> <code>AWS EC2</code> <code>Nginx</code></p>
-      <p align="center"><a href="https://github.com/SohailDad/identity-verify-api"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><img src="https://api.iconify.design/lucide/car.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> ATX Classic Cars AI Chatbot</h3>
-      <ul>
-        <li>Chatbot for classic car rental and chauffeur booking</li>
-        <li>Conversational AI for customer inquiries</li>
-        <li>Booking workflows and business logic</li>
-        <li>LangGraph for conversation management</li>
-      </ul>
-      <p><code>Next.js</code> <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Gemini AI</code> <code>Supabase</code></p>
-      <p align="center"><a href="https://github.com/SohailDad/atx-booking-chatbot"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> SecurityChecked AI Support</h3>
-      <ul>
-        <li>Worked on an AI-powered support chatbot</li>
-        <li>Knowledge-based question answering</li>
-        <li>Answers based on business-specific information</li>
-      </ul>
-      <p><code>AI</code> <code>RAG</code> <code>LLMs</code> <code>Python</code> <code>API Integration</code></p>
-      <p align="center"><a href="https://securitychecked.org/"><img src="https://img.shields.io/badge/Visit_Website-2F81F7?style=for-the-badge" alt="Visit Website" /></a></p>
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> GitHub Statistics
