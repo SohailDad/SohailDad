@@ -65,59 +65,90 @@ I'm a software developer focused on building full-stack applications, AI-powered
 
 ---
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> Tech Stack
 
-<div align="center">
-
-### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Languages
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,cpp" alt="Python, JavaScript, TypeScript, PHP, C++" />
-
-### <img src="https://api.iconify.design/lucide/palette.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Frontend and Mobile
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" alt="HTML, CSS, React, Next.js, Tailwind, Bootstrap" />
-<br />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-
-### <img src="https://api.iconify.design/lucide/server.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,laravel" alt="Node.js, Express, NestJS, FastAPI, Laravel" />
-<br />
-<img src="https://img.shields.io/badge/REST_APIs-2F81F7?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Authentication_%26_Authorization-2F81F7?style=flat-square" alt="Authentication and Authorization" />
-<img src="https://img.shields.io/badge/Backend_Architecture-2F81F7?style=flat-square" alt="Backend Architecture" />
-<img src="https://img.shields.io/badge/API_Integration-2F81F7?style=flat-square" alt="API Integration" />
-
-### <img src="https://api.iconify.design/lucide/bot.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> AI and Generative AI
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" alt="ChromaDB" />
-<br />
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="TensorFlow, PyTorch" />
-<br />
-<img src="https://img.shields.io/badge/LLMs-6f42c1?style=flat-square" alt="LLMs" />
-<img src="https://img.shields.io/badge/RAG-6f42c1?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/AI_Agents_%26_Agentic_Workflows-6f42c1?style=flat-square" alt="AI Agents and Agentic Workflows" />
-<img src="https://img.shields.io/badge/AI_Chatbots-6f42c1?style=flat-square" alt="AI Chatbots" />
-<img src="https://img.shields.io/badge/Face_Recognition-6f42c1?style=flat-square" alt="Face Recognition and Identity Verification" />
-<img src="https://img.shields.io/badge/DeepFace-6f42c1?style=flat-square" alt="DeepFace" />
-<img src="https://img.shields.io/badge/ArcFace-6f42c1?style=flat-square" alt="ArcFace" />
-<img src="https://img.shields.io/badge/RetinaFace-6f42c1?style=flat-square" alt="RetinaFace" />
-
-### <img src="https://api.iconify.design/lucide/database.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Databases
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,sqlite,prisma" alt="PostgreSQL, MongoDB, MySQL, Supabase, SQLite, Prisma" />
-
-### <img src="https://api.iconify.design/lucide/cloud.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Cloud and DevOps
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,ubuntu,git,github" alt="AWS, Docker, Nginx, Linux, Ubuntu, Git, GitHub" />
-<br />
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square" alt="AWS EC2" />
-<img src="https://img.shields.io/badge/Docker_(Basic)-2496ED?style=flat-square" alt="Docker (Basic)" />
-<img src="https://img.shields.io/badge/Server_Deployment-555555?style=flat-square" alt="Server Deployment" />
-<img src="https://img.shields.io/badge/Systemd_Services-555555?style=flat-square" alt="Systemd Services" />
-
-### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt="" /> Tools
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,npm,pnpm" alt="VS Code, Postman, Figma, npm, pnpm" />
-
-</div>
+<table>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/code-xml.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Languages</b></td>
+    <td>
+      <a href="https://python.org"><img src="https://skillicons.dev/icons?i=python" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Python</b></sub> &nbsp;&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>JavaScript</b></sub> &nbsp;&nbsp;
+      <a href="https://typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>TypeScript</b></sub> &nbsp;&nbsp;
+      <a href="https://php.net"><img src="https://skillicons.dev/icons?i=php" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>PHP</b></sub> &nbsp;&nbsp;
+      <a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>C++</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/palette.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Frontend</b></td>
+    <td>
+      <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>React</b></sub> &nbsp;&nbsp;
+      <a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Next.js</b></sub> &nbsp;&nbsp;
+      <a href="https://reactnative.dev"><img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>React&nbsp;Native</b></sub> &nbsp;&nbsp;
+      <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Tailwind</b></sub> &nbsp;&nbsp;
+      <a href="https://getbootstrap.com"><img src="https://skillicons.dev/icons?i=bootstrap" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Bootstrap</b></sub> &nbsp;&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>HTML5</b></sub> &nbsp;&nbsp;
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>CSS3</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/server.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Backend</b></td>
+    <td>
+      <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Node.js</b></sub> &nbsp;&nbsp;
+      <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Express</b></sub> &nbsp;&nbsp;
+      <a href="https://nestjs.com"><img src="https://skillicons.dev/icons?i=nestjs" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>NestJS</b></sub> &nbsp;&nbsp;
+      <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>FastAPI</b></sub> &nbsp;&nbsp;
+      <a href="https://laravel.com"><img src="https://skillicons.dev/icons?i=laravel" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Laravel</b></sub><br />
+      <code>REST&nbsp;APIs</code> <code>Authentication</code> <code>Authorization</code> <code>API&nbsp;Integration</code> <code>Backend&nbsp;Architecture</code>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/bot.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>AI</b></td>
+    <td>
+      <a href="https://langchain.com"><img src="https://api.iconify.design/simple-icons/langchain.svg?color=%237FC8A9" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>LangChain</b></sub> &nbsp;&nbsp;
+      <a href="https://langchain.com/langgraph"><img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%237FC8A9" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>LangGraph</b></sub> &nbsp;&nbsp;
+      <a href="https://ai.google.dev"><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Gemini</b></sub> &nbsp;&nbsp;
+      <a href="https://tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>TensorFlow</b></sub> &nbsp;&nbsp;
+      <a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>PyTorch</b></sub><br />
+      <code>LLMs</code> <code>RAG</code> <code>AI&nbsp;Agents</code> <code>Agentic&nbsp;Workflows</code> <code>AI&nbsp;Chatbots</code> <code>OpenAI&nbsp;API</code> <code>ChromaDB</code><br />
+      <code>Face&nbsp;Recognition</code> <code>Identity&nbsp;Verification</code> <code>DeepFace</code> <code>ArcFace</code> <code>RetinaFace</code>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/database.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Databases</b></td>
+    <td>
+      <a href="https://postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>PostgreSQL</b></sub> &nbsp;&nbsp;
+      <a href="https://mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>MongoDB</b></sub> &nbsp;&nbsp;
+      <a href="https://mysql.com"><img src="https://skillicons.dev/icons?i=mysql" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>MySQL</b></sub> &nbsp;&nbsp;
+      <a href="https://supabase.com"><img src="https://skillicons.dev/icons?i=supabase" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Supabase</b></sub> &nbsp;&nbsp;
+      <a href="https://sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>SQLite</b></sub> &nbsp;&nbsp;
+      <a href="https://prisma.io"><img src="https://skillicons.dev/icons?i=prisma" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Prisma</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/cloud.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Cloud&nbsp;&amp;&nbsp;DevOps</b></td>
+    <td>
+      <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>AWS</b></sub> &nbsp;&nbsp;
+      <a href="https://docker.com"><img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Docker</b></sub> &nbsp;&nbsp;
+      <a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Nginx</b></sub> &nbsp;&nbsp;
+      <a href="https://kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Linux</b></sub> &nbsp;&nbsp;
+      <a href="https://ubuntu.com"><img src="https://skillicons.dev/icons?i=ubuntu" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Ubuntu</b></sub><br />
+      <code>AWS&nbsp;EC2</code> <code>Docker&nbsp;(Basic)</code> <code>Server&nbsp;Deployment</code> <code>Systemd&nbsp;Services</code>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/wrench.svg?color=%232F81F7" width="16" height="16" align="absmiddle" alt="" /> <b>Tools</b></td>
+    <td>
+      <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Git</b></sub> &nbsp;&nbsp;
+      <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>GitHub</b></sub> &nbsp;&nbsp;
+      <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>VS&nbsp;Code</b></sub> &nbsp;&nbsp;
+      <a href="https://postman.com"><img src="https://skillicons.dev/icons?i=postman" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Postman</b></sub> &nbsp;&nbsp;
+      <a href="https://figma.com"><img src="https://skillicons.dev/icons?i=figma" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>Figma</b></sub> &nbsp;&nbsp;
+      <a href="https://npmjs.com"><img src="https://skillicons.dev/icons?i=npm" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>npm</b></sub> &nbsp;&nbsp;
+      <a href="https://pnpm.io"><img src="https://skillicons.dev/icons?i=pnpm" width="20" height="20" align="absmiddle" alt="" /></a>&nbsp;<sub><b>pnpm</b></sub><br />
+      <code>API&nbsp;Testing</code> <code>Environment&nbsp;Configuration</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
