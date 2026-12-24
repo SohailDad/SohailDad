@@ -157,9 +157,10 @@ I'm a software developer focused on building full-stack applications, AI-powered
 ## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%232F81F7" width="28" height="28" align="absmiddle" alt="" /> GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SohailDad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SohailDad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SohailDad&theme=github_dark" alt="GitHub Statistics" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SohailDad&theme=github_dark" alt="Top Languages" />
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app?user=SohailDad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
